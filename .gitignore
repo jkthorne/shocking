@@ -1,0 +1,20 @@
+# Crystal artifacts
+/docs/
+/lib/
+/bin/
+/.shards/
+*.dwarf
+
+# SQLite database
+*.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

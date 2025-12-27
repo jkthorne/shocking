@@ -1,0 +1,30 @@
+name: shocking
+version: 0.1.0
+
+authors:
+  - Your Name <your@email.com>
+
+description: |
+  A battery TUI with policy switching, status monitoring,
+  per-app usage tracking, and historical data visualization.
+
+targets:
+  shocking:
+    main: src/shocking.cr
+
+crystal: ">= 1.10.0"
+
+license: MIT
+
+dependencies:
+  crysterm:
+    github: crystallabs/crysterm
+    branch: master
+  sqlite3:
+    github: crystal-lang/crystal-sqlite3
+  toml:
+    github: crystal-community/toml.cr
+
+development_dependencies:
+  spectator:
+    github: icy-arctic-fox/spectator
